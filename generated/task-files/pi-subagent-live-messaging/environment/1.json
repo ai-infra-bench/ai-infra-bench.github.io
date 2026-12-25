@@ -1,0 +1,1 @@
+{"highlightedHtml":"<pre class=\"shiki ai-infra-paper\" style=\"background-color:#F8F7F3;color:#303638\"><code><span class=\"line\"><span>FROM sha256:95b13c4082432f20c58dda2919767637393dc0cb2374890c1e235ed71a036a87</span></span>\n<span class=\"line\"><span>RUN git config --system --add safe.directory /workspace/pi</span></span></code></pre>","lineCount":2}
