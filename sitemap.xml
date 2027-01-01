@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://infrabench.ai/</loc></url>
+  <url><loc>https://infrabench.ai/leaderboard</loc></url>
+  <url><loc>https://infrabench.ai/tasks</loc></url>
+  <url><loc>https://infrabench.ai/tasks/deepspeed-pipelined-zip-crc32-checkpoint</loc></url>
+  <url><loc>https://infrabench.ai/tasks/helion-triton-reduction-splits</loc></url>
+  <url><loc>https://infrabench.ai/tasks/inductor-coupled-memory-plan-packing</loc></url>
+  <url><loc>https://infrabench.ai/tasks/lmcache-bounded-partial-chunk-lifecycle</loc></url>
+  <url><loc>https://infrabench.ai/tasks/lmcache-multitier-eviction-store-prefetch</loc></url>
+  <url><loc>https://infrabench.ai/tasks/lmcache-multiworker-chaos-supervisor</loc></url>
+  <url><loc>https://infrabench.ai/tasks/megatron-disagg-pd-routing-and-handoff-scheduler</loc></url>
+  <url><loc>https://infrabench.ai/tasks/megatron-packed-seq-aux-loss</loc></url>
+  <url><loc>https://infrabench.ai/tasks/mooncake-rs-yielded-clock-eviction</loc></url>
+  <url><loc>https://infrabench.ai/tasks/nixl-ucx-zero-copy-raw-desc-sgl</loc></url>
+  <url><loc>https://infrabench.ai/tasks/tensorrt-llm-kv-v2-nanobind-host-prep</loc></url>
+  <url><loc>https://infrabench.ai/tasks/torchao-x86-lowbit-universal-lut-linear</loc></url>
+  <url><loc>https://infrabench.ai/tasks/torchtitan-rl-sparse-xor-delta-codec</loc></url>
+  <url><loc>https://infrabench.ai/tasks/trl-async-grpo-vectorized-tree-batcher</loc></url>
+  <url><loc>https://infrabench.ai/tasks/trl-chunked-loss-precision</loc></url>
+  <url><loc>https://infrabench.ai/tasks/verl-async-rl-rollout-router-and-hybrid-scheduler</loc></url>
+  <url><loc>https://infrabench.ai/tasks/vllm-async-pp-token-handoff</loc></url>
+  <url><loc>https://infrabench.ai/tasks/vllm-coupled-chunked-prefill-lora-slo-scheduler</loc></url>
+  <url><loc>https://infrabench.ai/tasks/vllm-cpu-offload-reset-inflight</loc></url>
+  <url><loc>https://infrabench.ai/tasks/vllm-dp-multi-port-supervisor</loc></url>
+  <url><loc>https://infrabench.ai/tasks/vllm-hierarchical-shm-futex-cpu-allreduce</loc></url>
+  <url><loc>https://infrabench.ai/tasks/vllm-modular-moe-config-ownership</loc></url>
+  <url><loc>https://infrabench.ai/tasks/vllm-moe-permute-batch-scaling</loc></url>
+  <url><loc>https://infrabench.ai/tasks/vllm-mooncake-eagle-mamba-partial-tail</loc></url>
+  <url><loc>https://infrabench.ai/tasks/vllm-prefix-cache-eviction-and-scheduling</loc></url>
+  <url><loc>https://infrabench.ai/tasks/vllm-runner-v2-selection</loc></url>
+</urlset>
